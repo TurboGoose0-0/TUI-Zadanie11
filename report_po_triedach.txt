@@ -1,0 +1,47 @@
+=== baseline ===
+              precision    recall  f1-score   support
+
+    lietadlo      0.667     0.793     0.725      1000
+        auto      0.795     0.816     0.805      1000
+        vták      0.651     0.498     0.564      1000
+       mačka      0.462     0.560     0.507      1000
+       jeleň      0.691     0.579     0.630      1000
+         pes      0.629     0.604     0.616      1000
+        žaba      0.757     0.793     0.774      1000
+         kôň      0.796     0.735     0.764      1000
+         loď      0.777     0.820     0.798      1000
+      kamión      0.787     0.774     0.781      1000
+
+    accuracy                          0.697     10000
+   macro avg      0.701     0.697     0.696     10000
+weighted avg      0.701     0.697     0.696     10000
+Najčastejšie zámeny (skutočná -> predikovaná):
+  pes -> mačka: 214x
+  mačka -> pes: 156x
+  jeleň -> mačka: 103x
+  vták -> mačka: 99x
+  vták -> lietadlo: 98x
+
+=== augmentacia ===
+              precision    recall  f1-score   support
+
+    lietadlo      0.758     0.830     0.792      1000
+        auto      0.872     0.868     0.870      1000
+        vták      0.681     0.650     0.665      1000
+       mačka      0.597     0.557     0.576      1000
+       jeleň      0.710     0.706     0.708      1000
+         pes      0.652     0.680     0.666      1000
+        žaba      0.780     0.829     0.804      1000
+         kôň      0.796     0.810     0.803      1000
+         loď      0.894     0.832     0.862      1000
+      kamión      0.858     0.836     0.847      1000
+
+    accuracy                          0.760     10000
+   macro avg      0.760     0.760     0.759     10000
+weighted avg      0.760     0.760     0.759     10000
+Najčastejšie zámeny (skutočná -> predikovaná):
+  mačka -> pes: 159x
+  pes -> mačka: 144x
+  vták -> jeleň: 83x
+  mačka -> žaba: 77x
+  loď -> lietadlo: 74x

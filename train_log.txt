@@ -1,0 +1,119 @@
+Zariadenie: cpu | veľkosti množín: {'train': 45000, 'val': 5000, 'test': 10000}
+
+=== baseline (545,098 parametrov) ===
+epocha  1: train loss 1.411 acc 0.498 | val loss 1.124 acc 0.610
+epocha  2: train loss 1.032 acc 0.638 | val loss 0.990 acc 0.654
+epocha  3: train loss 0.881 acc 0.692 | val loss 0.930 acc 0.677
+epocha  4: train loss 0.779 acc 0.730 | val loss 0.848 acc 0.704
+epocha  5: train loss 0.687 acc 0.762 | val loss 0.842 acc 0.712
+epocha  6: train loss 0.603 acc 0.789 | val loss 0.880 acc 0.703
+epocha  7: train loss 0.530 acc 0.815 | val loss 0.850 acc 0.716
+epocha  8: train loss 0.451 acc 0.844 | val loss 0.896 acc 0.706
+epocha  9: train loss 0.375 acc 0.871 | val loss 0.965 acc 0.708
+epocha 10: train loss 0.305 acc 0.896 | val loss 1.029 acc 0.701
+epocha 11: train loss 0.246 acc 0.916 | val loss 1.172 acc 0.698
+epocha 12: train loss 0.194 acc 0.934 | val loss 1.277 acc 0.695
+epocha 13: train loss 0.154 acc 0.949 | val loss 1.363 acc 0.689
+epocha 14: train loss 0.123 acc 0.960 | val loss 1.467 acc 0.695
+epocha 15: train loss 0.096 acc 0.968 | val loss 1.555 acc 0.691
+epocha 16: train loss 0.082 acc 0.974 | val loss 1.705 acc 0.689
+epocha 17: train loss 0.085 acc 0.971 | val loss 1.889 acc 0.687
+epocha 18: train loss 0.071 acc 0.976 | val loss 1.961 acc 0.691
+epocha 19: train loss 0.068 acc 0.977 | val loss 2.072 acc 0.672
+epocha 20: train loss 0.081 acc 0.971 | val loss 2.050 acc 0.689
+epocha 21: train loss 0.068 acc 0.977 | val loss 2.114 acc 0.687
+epocha 22: train loss 0.044 acc 0.985 | val loss 2.144 acc 0.688
+epocha 23: train loss 0.053 acc 0.982 | val loss 2.304 acc 0.677
+epocha 24: train loss 0.064 acc 0.977 | val loss 2.242 acc 0.676
+epocha 25: train loss 0.049 acc 0.984 | val loss 2.398 acc 0.687
+epocha 26: train loss 0.040 acc 0.986 | val loss 2.479 acc 0.681
+epocha 27: train loss 0.037 acc 0.988 | val loss 2.639 acc 0.685
+epocha 28: train loss 0.036 acc 0.988 | val loss 2.613 acc 0.688
+epocha 29: train loss 0.064 acc 0.978 | val loss 2.604 acc 0.678
+epocha 30: train loss 0.056 acc 0.980 | val loss 2.575 acc 0.685
+
+=== augmentacia (545,098 parametrov) ===
+epocha  1: train loss 1.614 acc 0.413 | val loss 1.292 acc 0.531
+epocha  2: train loss 1.291 acc 0.537 | val loss 1.071 acc 0.614
+epocha  3: train loss 1.160 acc 0.586 | val loss 0.998 acc 0.648
+epocha  4: train loss 1.086 acc 0.616 | val loss 0.951 acc 0.659
+epocha  5: train loss 1.036 acc 0.632 | val loss 0.919 acc 0.678
+epocha  6: train loss 0.992 acc 0.651 | val loss 0.883 acc 0.687
+epocha  7: train loss 0.956 acc 0.661 | val loss 0.881 acc 0.683
+epocha  8: train loss 0.926 acc 0.672 | val loss 0.849 acc 0.695
+epocha  9: train loss 0.906 acc 0.681 | val loss 0.857 acc 0.693
+epocha 10: train loss 0.885 acc 0.690 | val loss 0.822 acc 0.706
+epocha 11: train loss 0.860 acc 0.695 | val loss 0.847 acc 0.700
+epocha 12: train loss 0.847 acc 0.703 | val loss 0.789 acc 0.725
+epocha 13: train loss 0.835 acc 0.707 | val loss 0.790 acc 0.730
+epocha 14: train loss 0.815 acc 0.712 | val loss 0.795 acc 0.723
+epocha 15: train loss 0.808 acc 0.716 | val loss 0.772 acc 0.730
+epocha 16: train loss 0.796 acc 0.721 | val loss 0.785 acc 0.733
+epocha 17: train loss 0.782 acc 0.724 | val loss 0.750 acc 0.740
+epocha 18: train loss 0.778 acc 0.727 | val loss 0.742 acc 0.749
+epocha 19: train loss 0.766 acc 0.730 | val loss 0.742 acc 0.745
+epocha 20: train loss 0.754 acc 0.733 | val loss 0.732 acc 0.744
+epocha 21: train loss 0.744 acc 0.738 | val loss 0.735 acc 0.750
+epocha 22: train loss 0.742 acc 0.741 | val loss 0.724 acc 0.747
+epocha 23: train loss 0.738 acc 0.742 | val loss 0.743 acc 0.747
+epocha 24: train loss 0.734 acc 0.741 | val loss 0.735 acc 0.745
+epocha 25: train loss 0.724 acc 0.745 | val loss 0.717 acc 0.756
+epocha 26: train loss 0.714 acc 0.749 | val loss 0.717 acc 0.754
+epocha 27: train loss 0.713 acc 0.750 | val loss 0.753 acc 0.738
+epocha 28: train loss 0.713 acc 0.749 | val loss 0.711 acc 0.757
+epocha 29: train loss 0.707 acc 0.752 | val loss 0.712 acc 0.759
+epocha 30: train loss 0.696 acc 0.756 | val loss 0.703 acc 0.758
+
+    variant  augmentacia  parametre  najlepsia_epocha  cas_ucenia_s  train_acc  val_acc  val_macro_f1  test_acc  test_macro_f1
+   baseline        False     545098                 5         812.7   0.807178   0.7118      0.711620    0.6972       0.696403
+augmentacia         True     545098                30         887.6   0.799000   0.7580      0.759051    0.7598       0.759322
+
+=== baseline ===
+              precision    recall  f1-score   support
+
+    lietadlo      0.667     0.793     0.725      1000
+        auto      0.795     0.816     0.805      1000
+        vták      0.651     0.498     0.564      1000
+       mačka      0.462     0.560     0.507      1000
+       jeleň      0.691     0.579     0.630      1000
+         pes      0.629     0.604     0.616      1000
+        žaba      0.757     0.793     0.774      1000
+         kôň      0.796     0.735     0.764      1000
+         loď      0.777     0.820     0.798      1000
+      kamión      0.787     0.774     0.781      1000
+
+    accuracy                          0.697     10000
+   macro avg      0.701     0.697     0.696     10000
+weighted avg      0.701     0.697     0.696     10000
+Najčastejšie zámeny (skutočná -> predikovaná):
+  pes -> mačka: 214x
+  mačka -> pes: 156x
+  jeleň -> mačka: 103x
+  vták -> mačka: 99x
+  vták -> lietadlo: 98x
+
+=== augmentacia ===
+              precision    recall  f1-score   support
+
+    lietadlo      0.758     0.830     0.792      1000
+        auto      0.872     0.868     0.870      1000
+        vták      0.681     0.650     0.665      1000
+       mačka      0.597     0.557     0.576      1000
+       jeleň      0.710     0.706     0.708      1000
+         pes      0.652     0.680     0.666      1000
+        žaba      0.780     0.829     0.804      1000
+         kôň      0.796     0.810     0.803      1000
+         loď      0.894     0.832     0.862      1000
+      kamión      0.858     0.836     0.847      1000
+
+    accuracy                          0.760     10000
+   macro avg      0.760     0.760     0.759     10000
+weighted avg      0.760     0.760     0.759     10000
+Najčastejšie zámeny (skutočná -> predikovaná):
+  mačka -> pes: 159x
+  pes -> mačka: 144x
+  vták -> jeleň: 83x
+  mačka -> žaba: 77x
+  loď -> lietadlo: 74x
+
+Výsledky sú v priečinku results/
